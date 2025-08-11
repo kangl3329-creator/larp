@@ -1,0 +1,158 @@
+{
+  "initial_state": "game_start",
+  "states": {
+    "game_start": {
+      "message": "欢迎来到《谜案》剧本杀 - 古宅疑云",
+      "options": [
+        {
+          "text": "开始游戏",
+          "next_state": "scene_1"
+        }
+      ],
+      "required_players": 3
+    },
+    "scene_1": {
+      "message": "你们在一个阴森的古宅中醒来。房间里有一具尸体，是这座宅子的主人。每个人都发现自己口袋里有一张纸条...",
+      "options": [
+        {
+          "text": "查看纸条",
+          "next_state": "scene_1_note"
+        },
+        {
+          "text": "检查尸体",
+          "next_state": "scene_1_body"
+        },
+        {
+          "text": "观察房间",
+          "next_state": "scene_1_room"
+        }
+      ]
+    },
+    "scene_1_note": {
+      "message": "纸条上写着：'欢迎来到我的游戏。你们中有一个是凶手，但连凶手自己也不记得了。找出真相，活着离开。'",
+      "options": [
+        {
+          "text": "检查尸体",
+          "next_state": "scene_1_body"
+        },
+        {
+          "text": "与其他人讨论纸条内容",
+          "next_state": "scene_1_discuss"
+        }
+      ]
+    },
+    "scene_1_body": {
+      "message": "死者是被利器刺中心脏致死的。在尸体旁边发现了一把沾血的餐刀，但血迹有些奇怪...",
+      "options": [
+        {
+          "text": "仔细检查血迹",
+          "next_state": "scene_1_blood"
+        },
+        {
+          "text": "寻找其他线索",
+          "next_state": "scene_1_clues"
+        }
+      ]
+    },
+    "scene_1_blood": {
+      "message": "血迹似乎是后来涂抹上去的，真正的凶器可能另有其人。房间角落有一个上锁的箱子。",
+      "options": [
+        {
+          "text": "寻找钥匙",
+          "next_state": "scene_2_key"
+        },
+        {
+          "text": "暴力破解箱子",
+          "next_state": "scene_2_force"
+        }
+      ]
+    },
+    "scene_2_key": {
+      "message": "在书房的抽屉里，你们找到了一把古旧的钥匙，以及一本日记。",
+      "options": [
+        {
+          "text": "阅读日记",
+          "next_state": "scene_2_diary"
+        },
+        {
+          "text": "直接开箱子",
+          "next_state": "scene_2_box"
+        }
+      ]
+    },
+    "scene_2_diary": {
+      "message": "日记记载着一个惊人的秘密：死者一直在进行某种神秘实验，而你们都是实验品...",
+      "options": [
+        {
+          "text": "继续阅读",
+          "next_state": "scene_2_diary_2"
+        },
+        {
+          "text": "去开箱子",
+          "next_state": "scene_2_box"
+        }
+      ]
+    },
+    "scene_2_box": {
+      "message": "箱子里有一份实验记录和一把真正的凶器 - 一把精致的匕首。记录显示你们都被注射了某种药物...",
+      "options": [
+        {
+          "text": "查看实验记录",
+          "next_state": "scene_3_record"
+        },
+        {
+          "text": "检查匕首",
+          "next_state": "scene_3_weapon"
+        }
+      ]
+    },
+    "scene_3_record": {
+      "message": "记录显示，死者在进行记忆操纵实验。你们都是被选中的实验对象，而其中一人的记忆被植入了杀人的指令...",
+      "options": [
+        {
+          "text": "尝试回忆",
+          "next_state": "scene_final_memory"
+        },
+        {
+          "text": "对质其他人",
+          "next_state": "scene_final_confront"
+        }
+      ]
+    },
+    "scene_final_memory": {
+      "message": "通过集体回忆，真相渐渐浮出水面。死者的实验出了差错，他自己才是那个被植入杀人记忆的人...",
+      "options": [
+        {
+          "text": "寻找解药",
+          "next_state": "ending_good"
+        },
+        {
+          "text": "立即逃离",
+          "next_state": "ending_escape"
+        }
+      ]
+    },
+    "ending_good": {
+      "message": "你们在实验室找到了解药，成功清除了被植入的虚假记忆。所有人都是受害者，而真相大白。游戏胜利！",
+      "options": [
+        {
+          "text": "重新开始",
+          "next_state": "game_start"
+        }
+      ],
+      "is_ending": true,
+      "ending_type": "good"
+    },
+    "ending_escape": {
+      "message": "你们慌乱逃离了古宅，但记忆操纵的影响并未消除。这个秘密将永远伴随着你们。游戏结束。",
+      "options": [
+        {
+          "text": "重新开始",
+          "next_state": "game_start"
+        }
+      ],
+      "is_ending": true,
+      "ending_type": "normal"
+    }
+  }
+} 

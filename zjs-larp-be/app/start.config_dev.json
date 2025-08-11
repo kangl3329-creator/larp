@@ -1,0 +1,9 @@
+{
+  "apps": [
+    {
+      "name": "larp_server",
+      "interpreter": "/opt/miniconda3/envs/larp/bin/python",
+      "script": "main.py"
+    }
+  ]
+}

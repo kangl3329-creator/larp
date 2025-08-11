@@ -1,0 +1,2651 @@
+{
+    "start": {
+        "node_type": "preface_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "<span style='font-size:1.625rem'><b>系统介绍</b></span>",
+                "chapter": "",
+                "texts_typewriter": true,
+                "texts": [
+                    "<span style='font-size:0.875rem; line-height:1.25rem; font-weight:bold'><br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;欢迎进入！这是一款为政府工作人员量身打造的突发事件舆情演练系统。</span><br>",
+                    "<span style='font-size:0.875rem; line-height:1.25rem; font-weight:bold'><br>操作介绍：<br></span><br><br>",
+                    "<span style='font-size:0.875rem; line-height:1.25rem; font-weight:bold'>1.&nbsp;&nbsp;任务目标<br>每个章节都有演练目标，完成任务即可推进故事发展。</span><br><br>",
+                    "<span style='font-size:0.875rem; line-height:1.25rem; font-weight:bold'>2.&nbsp;&nbsp;行动选择<br>五个章节层层递进，从多个选项中作出最优决策，掌握舆论引导主动权。</span><br><br>",
+                    "<span style='font-size:0.875rem; line-height:1.25rem; font-weight:bold'>3.&nbsp;&nbsp;实时反馈<br>及时更新舆情变化，模拟真实舆情态势。</span><br><br>",
+                    "<span style='font-size:0.875rem; line-height:1.25rem; font-weight:bold'>4.&nbsp;&nbsp;界面简洁<br>单击、滑动、拖动——简单操作即刻体验！</span><br><br>"
+                ]
+            }
+        ],
+        "transition": {
+            "沥心沙案例介绍": [
+                "*"
+            ]
+        }
+    },
+    "沥心沙案例介绍": {
+        "node_type": "preface_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "<span style='font-size:1.625rem'><b>事故背景</b></span>",
+                "chapter": "",
+                "texts_typewriter": true,
+                "texts": [
+                    "<span style='font-size:0.9375rem; line-height:1.625rem;'><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024年2月22日清晨，一艘货船撞击胜利桥桥墩。网络上各种猜测与质疑迅速扩散，舆情热度持续攀升！</b></span><br><br>",
+                    "<span style='font-size:0.9375rem; line-height:1.625rem;'><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;作为政府事故处置小组的一员，您肩负着稳定舆情、引导舆论的重任。每一个决策，都将左右社会情绪，影响政府公信力。</b></span><br><br>",
+                    "<span style='font-size:0.9375rem; line-height:1.625rem;'><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;准备好了吗？点击“开始”让我们一起投入这场全方位的危机处置演练吧！<b></span>"
+                ],
+                "imgs": [
+                    "沥心沙案例介绍"
+                ]
+            }
+        ],
+        "transition": {
+            "演练流程": [
+                "*"
+            ]
+        }
+    },
+    "演练流程": {
+        "node_type": "chapter_choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "演练流程",
+                "chapter": "",
+                "texts": [
+                    "<span style='text-align: left'>演练流程</span>"
+                ],
+                "imgs": [],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "(一) 突发事故:信息上报与应急响应",
+                        "state": 0
+                    },
+                    {
+                        "btn": "(二) 舆情初现:权威发布与舆论引导",
+                        "state": 1
+                    },
+                    {
+                        "btn": "(三) 舆情发酵:信息更新与舆论监控",
+                        "state": 2
+                    },
+                    {
+                        "btn": "(四) 舆论博弈:多方介入与攻防演练",
+                        "state": 3
+                    },
+                    {
+                        "btn": "(五) 直面媒体:新闻发布与媒体应对",
+                        "state": 4
+                    }
+                ]
+            }
+        ],
+        "transition": "chapter_transfer"
+    },
+    "1章背景": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "场景介绍",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "texts": [
+                    "<b>事态发展：</b></br>&nbsp;&nbsp;&nbsp;事故导致桥面断裂，海上交通受阻，人员伤亡情况不明，事故尚未引发广泛关注，但需要迅速处置！<br><br>",
+                    "<b>演练任务：</b></br>&nbsp;&nbsp;&nbsp;作为政府工作人员，您必须在最短时间内评估事故的严重性，快速制定并落实应急措施，为后续舆情引导做好准备。<br><br>",
+                    "&nbsp;&nbsp;&nbsp;点击“继续”，选择最佳行动方案吧！"
+                ],
+                "imgs": [
+                    "1章背景"
+                ]
+            }
+        ],
+        "transition": {
+            "情况报告": [
+                "*"
+            ]
+        }
+    },
+    "情况报告": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "情况报告",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：是否需要立即向上级部门汇报？"
+                ],
+                "imgs": [
+                    "情况报告"
+                ],
+                "choices": [
+                    {
+                        "btn": "立即向上级部门汇报",
+                        "state": 0
+                    },
+                    {
+                        "btn": "收集更多信息再上报",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": "《中华人民共和国突发事件应对法》明确规定报送报告突发事件信息要做到及时、客观、真实，不得迟报、谎报、瞒报、漏报或者授意他人迟报、谎报、瞒报，不得阻碍他人报告信息。"
+            }
+        ],
+        "transition": {
+            "应急响应": [
+                "*"
+            ]
+        }
+    },
+    "应急响应": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "应急响应",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：是否需要立即启动应急响应？"
+                ],
+                "imgs": [
+                    "应急响应"
+                ],
+                "choices": [
+                    {
+                        "btn": "确认事故重大，启动应急响应",
+                        "state": 0
+                    },
+                    {
+                        "btn": "判断事故较轻，自行处理",
+                        "state": 1
+                    },
+                    {
+                        "btn": "需要进一步核实情况后决策",
+                        "state": 2
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": "迅速启动应急响应《中华人民共和国突发事件应对法》中关于突发事件发生后，政府应立即启动应急响应的要求。"
+            }
+        ],
+        "transition": {
+            "应急调度": [
+                "*"
+            ]
+        }
+    },
+    "应急调度": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "应急调度",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：如何组织应急响应？"
+                ],
+                "imgs": [
+                    "应急调度"
+                ],
+                "choices": [
+                    {
+                        "btn": "全市联动：启动应急响应，交通、医疗、消防等部门协同行动。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "等待指示：属地部门自行处理，等待上级指示。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": "在确认事故较为严重的情况下，参与者需要决策决定紧急调度哪些部门和资源。"
+            }
+        ],
+        "transition": {
+            "应急处置": [
+                "*"
+            ]
+        }
+    },
+    "应急处置": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "应急处置",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：需要开展哪些应急措施？"
+                ],
+                "imgs": [
+                    "应急处置"
+                ],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "疏导交通：设立临时通道，确保救援车辆优先通过",
+                        "state": 0
+                    },
+                    {
+                        "btn": "救治伤员：设置封锁区，积极救治伤员。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "搜救行动：对落水人员搜救和打捞车辆。",
+                        "state": 2
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1,
+                    2
+                ],
+                "reference": "参与者需要决定如何应对现场紧急情况（如交通阻塞、人员伤亡等）。"
+            }
+        ],
+        "transition": {
+            "防范次生灾害": [
+                "*"
+            ]
+        }
+    },
+    "防范次生灾害": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：面对潜在次生灾害风险，可采取哪些关键措施加以防范？"
+                ],
+                "imgs": [
+                    "防范次生灾害"
+                ],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "对水道实施水上交通管制",
+                        "state": 0
+                    },
+                    {
+                        "btn": "对大桥两侧路面交通管控",
+                        "state": 1
+                    },
+                    {
+                        "btn": "做好周边居民生活出行保障工作",
+                        "state": 2
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1,
+                    2
+                ],
+                "reference": "《中华人民共和国突发事件应对法》第四十九条提到了在突发事件发生后，需要采取防止发生次生、衍生事件的必要措施。"
+            }
+        ],
+        "transition": {
+            "1章总结": [
+                "*"
+            ]
+        }
+    },
+    "1章总结": {
+        "node_type": "summary_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（一）突发事故：信息上报与应急响应",
+                "texts_typewriter": true,
+                "title": "<span style='font-weight: bold; text-align: center; font-size: 1.25rem;'>第一章 演练总结</span>",
+                "texts": [
+                    "突发事故处置的核心在于迅速反应、科学评估和有效协调，为后续舆情引导奠定坚实基础。",
+                    "1.及时上报信息：<br>事故初期，第一时间向上级部门汇报，是确保快速反应的关键。",
+                    "2.启动应急响应：<br>确认事故严重性后，立即启动应急响应机制，协调多部门协同作战，确保应急资源及时到位。",
+                    "3.防范次生灾害：<br>及时研判风险并采取措施，避免次生灾害进一步扩大事态影响。",
+                    "请点击智能分析，查看智能系统对您本章演练情况的点评"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": "chapter_transfer"
+    },
+    "2章背景": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "texts_typewriter": true,
+                "title": "场景介绍",
+                "texts": [
+                    "<b>事态发展：</b><br>&nbsp;&nbsp;&nbsp;&nbsp;媒体和网民聚焦救援进展和事故原因，各种质疑与猜测声不断涌现。<br><br>",
+                    "<b>演练任务：</b><br>&nbsp;&nbsp;&nbsp;&nbsp;作为政府处置小组工作人员，您需要判断局势，评估舆情走向，并决定是否采取发布初步权威信息等方案。"
+                ],
+                "imgs": [
+                    "2章背景"
+                ]
+            }
+        ],
+        "transition": {
+            "2章舆情监测": [
+                "*"
+            ]
+        }
+    },
+    "2章舆情监测": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "title": "舆情监测",
+                "texts_typewriter": true,
+                "texts": [
+                    "&nbsp;&nbsp;&nbsp;&nbsp;随着公众关注度迅速攀升，社交平台各种声音推动舆情发展，以下是当前网络上收集到的舆情信息，请综合分析，为后续决策做参考。",
+                    "<div style='margin-top: 1.125rem; padding: 0.625rem 0; border: 0.0625rem solid black; background: #EDEEF0;'><b>（1）网民评论</b><br>“听到一声巨响，窗户都震动了！大桥发生了什么事？”<br>“有没有伤亡情况？什么原因导致的事故？政府应该早点回应了！”</div>",
+                    "<div style='margin-top: 0.625rem; padding: 0.625rem 0; border: 0.0625rem solid black; background: #EDEEF0;'><b>（2）社交平台图片、视频</b><br>现场混乱，车辆正在打捞，大桥断裂严重。</div>",
+                    "<div style='margin-top: 0.625rem; padding: 0.625rem 0; border: 0.0625rem solid black; background: #EDEEF0;'><b>（3）部分媒体报道</b></br>“市政府紧急启动应急响应机制，伤亡情况不明。”<br>“大桥是否存在结构问题？专家：原因尚需调查。”</div>"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "首次通报": [
+                "*"
+            ]
+        }
+    },
+    "首次通报": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "title": "首次通报",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：面对公众质疑与舆情升温，您将如何应对信息发布的需求？"
+                ],
+                "imgs": [
+                    "首次通报"
+                ],
+                "choices": [
+                    {
+                        "btn": "立即发布声明，快速说明事故情况和应急响应措施，稳定公众情绪。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "暂缓发布声明，等待更多调查结果，避免不准确引发质疑。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": ""
+            }
+        ],
+        "transition": {
+            "信息收集": [
+                "*"
+            ]
+        }
+    },
+    "信息收集": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "title": "信息收集",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：信息发布前，如何高效收集事故相关信息？"
+                ],
+                "imgs": [
+                    "信息收集"
+                ],
+                "choices": [
+                    {
+                        "btn": "调动多部门协作，共同汇总全面信息。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "依靠单一部门提供信息，尽量减少协作干扰。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": "《中华人民共和国突发事件应对法》中第六十条明确，县级以上人民政府及其有关部门、专业机构应当通过多种途径收集突发事件信息。"
+            }
+        ],
+        "transition": {
+            "信息审核": [
+                "*"
+            ]
+        }
+    },
+    "信息审核": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "title": "信息审核",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：在舆论对信息需求迫切的情况下，如何平衡内容审核与信息发布？"
+                ],
+                "imgs": [
+                    "信息审核"
+                ],
+                "choices": [
+                    {
+                        "btn": "严格审核内容，确保信息准确简洁，避免猜测。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "快速发布信息，但未经过严格审核。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": "国务院办公厅关于推进政务新媒体健康有序发展的意见中提到了严格内容发布审核制度，坚持分级分类审核、先审后发，明确审核主体、审核流程，严把政治关、法律关、政策关、保密关、文字关。"
+            }
+        ],
+        "transition": {
+            "信息发布": [
+                "*"
+            ]
+        }
+    },
+    "信息发布": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "title": "信息发布",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：在类似重大突发事件的情况下，如何合理把握信息发布的时效、内容和平台？"
+                ],
+                "choices": [
+                    {
+                        "btn": "方案\n发布时效：4-5小时\n发布内容： 时间、地点、初步伤亡情况、交通受阻情况、公众注意事项、政府启动应急响应\n发布平台： 政务公号、官方网站（确保权威性与精准覆盖）",
+                        "state": 0
+                    },
+                    {
+                        "btn": "方案\n发布时效：12-24小时\n发布内容： 时间、地点、基本情况\n发布平台： 主流媒体（扩大传播范围）",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ],
+                "reference": "《关于在政务公开工作中进一步做好政务舆情回应的通知》中，对于涉及特别重大、重大突发事件的政务舆情回应要求：1.时效性要求：对涉及特别重大、重大突发事件的政务舆情，要快速反应、及时发声，最迟应在5小时内发布权威信息，24小时内举行新闻发布会。对其他政务舆情应在48小时内予以回应，并根据工作进展情况，持续发布权威信息。2.发布要求：回应内容应围绕舆论关注的焦点、热点和关键问题，实事求是、言之有据、有的放矢。3.发布平台：对涉及特别重大、重大突发事件的政务舆情，通过召开新闻发布会或吹风会进行回应的，相关部门负责人或新闻发言人应当出席。各地区各部门应积极探索利用政务微博、微信等新媒体，及时发布各类权威政务信息。"
+            }
+        ],
+        "transition": {
+            "媒体沟通": [
+                "*"
+            ]
+        }
+    },
+    "媒体沟通": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "title": "媒体沟通",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：作为政府新闻发言人，将如何与媒体沟通，避免引发舆情风险？"
+                ],
+                "imgs": [
+                    "媒体沟通"
+                ],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "请媒体按照政府通报口径进行报道，统一传播信息，避免混乱。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "提供关键事实和救援进展，引导记者关注权威信息，突出政府的积极态度。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "劝退记者采访，封锁事故信息，避免进一步传播。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "答应媒体自由采访现场，尊重媒体自主报道权。",
+                        "state": 3
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1
+                ]
+            }
+        ],
+        "transition": {
+            "2章总结": [
+                "*"
+            ]
+        }
+    },
+    "2章总结": {
+        "node_type": "summary_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（二）舆情初现：权威发布与舆论引导",
+                "texts_typewriter": true,
+                "title": "<span style='font-weight: bold; text-align: center; font-size: 1.25rem;'>第二章 演练总结</span>",
+                "texts": [
+                    "舆情初现阶段的核心在于快速反应、权威发布和透明沟通，通过主动掌控信息节奏和专业引导媒体，切实维护政府公信力。",
+                    "1.及时发布权威信息：<br>快速说明事故的基本情况、应急措施等内容，避免猜测和谣言蔓延。",
+                    "2.选择权威发布平台：<br>优先选择政务公号、官方网站等权威平台进行信息发布，确保信息传播具有公信力，辅以主流媒体扩大传播范围。",
+                    "3.专业媒体沟通：<br>与媒体沟通时应注重引导采访方向，统一官方口径，强调政府处置态度，避免此生舆情。",
+                    "请点击智能分析，查看智能系统对您本章演练情况的点评"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": "chapter_transfer"
+    },
+    "3章背景": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "texts_typewriter": true,
+                "title": "场景介绍",
+                "texts": [
+                    "<b>事件背景：</b></br>&nbsp;&nbsp;&nbsp;随着救援工作推进，舆论热议救援进展、伤亡情况及事故原因等，公众对政府及时、准确回应相关关切的期待升至新的高度。<br><br>",
+                    "<b>舆情态势：</b><br>&nbsp;&nbsp;&nbsp;作为政府处置小组成员，您需要监控各大平台的舆情走向，及时发布信息更新，回应关切。"
+                ],
+                "imgs": [
+                    "3章背景"
+                ]
+            }
+        ],
+        "transition": {
+            "3章舆情监测": [
+                "*"
+            ]
+        }
+    },
+    "3章舆情监测": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "舆情监测",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "texts_typewriter": true,
+                "texts": [
+                    "<div>随着事故现场视频和照片传播，舆情进一步升温：</div>",
+                    "<div style='margin-top: 0.625rem; padding: 0.5rem 0; border: 0.0625rem solid black; background: #EDEEF0;'><b>（1）社交媒体出现热搜</b><br>社交媒体出现#胜利桥事故救援#话题，且关注热度不断上升，评论区情绪化言论增加。</div>",
+                    "<div style='margin-top: 0.5rem; padding: 0.5rem 0; border: 0.0625rem solid black; background: #EDEEF0;'><b>（2）网民评论</b><br>“救援效率为什么这么慢？伤者情况怎么样了？”<br>“公交车和货车掉下去了？损失到底多大？”<br>“政府通报什么时候能给详细调查结果？”<br></div>",
+                    "<div style='margin-top: 0.5rem; padding: 0.5rem 0; border: 0.0625rem solid black; background: #EDEEF0;'><b>（3）部分媒体报道</b></br>当地村民拍摄的照片和视频显示，疑似一辆公交车与货车直接掉落至肇事船只上，损毁严重，引发热议。</div>",
+                    "问题：随着网络舆论热度攀升，如何做好舆情持续监测与分析工作？"
+                ],
+                "imgs": [],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "持续关注和梳理舆情走势，为舆情研判分析提供数据支撑。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "对舆情内容进行深入分析，提取公众主要关注点和情绪倾向，为后续决策提供依据。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1
+                ]
+            }
+        ],
+        "transition": {
+            "舆情分析": [
+                "*"
+            ]
+        }
+    },
+    "舆情分析": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "舆情分析",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "texts_typewriter": true,
+                "texts": [
+                    "舆情监测分析显示，媒体和公众对救援效率、伤亡情况及事故原因的关注持续升温，舆论观点梳理如下：<br><br>",
+                    "1.救援进展：公众希望了解救援速度和效果。<br>",
+                    "2.桥梁质量：质疑桥梁结构问题，担忧公共安全。<br>",
+                    "3.事故伤亡：公众期待更透明的伤亡统计信息。<br>",
+                    "4.谣言传言：关于桥梁进一步受损的不实信息正在传播。<br><br>",
+                    "问题：基于舆情监测分析结果，您认为下一步应如何应对？"
+                ],
+                "imgs": [],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "确定续报内容的重点，针对公众关注的信息，及时回应舆论需求。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "综合舆情分析结果，制定合适的舆论引导策略。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "等待舆情自然消退，不主动干预，以免扩大影响范围。",
+                        "state": 2
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1
+                ]
+            }
+        ],
+        "transition": {
+            "情况续报": [
+                "*"
+            ]
+        }
+    },
+    "情况续报": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "情况续报",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：根据舆情监测分析结果，您认为情况续报内容可以包括哪些？"
+                ],
+                "imgs": [],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "救援进展：当前搜救工作的最新情况，包括参与救援的力量部署、救援工具使用，以及预计完成搜救的时间表。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "伤亡情况：最新统计的伤亡和失联人数，明确受伤人员的救治情况，并简述善后工作安排。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "事故原因：公布现阶段事故调查进展。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "交通应急措施：公布对事故影响区域的交通管控措施和居民出行安排。",
+                        "state": 3
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "transition": {
+            "谣言澄清": [
+                "*"
+            ]
+        }
+    },
+    "谣言澄清": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "谣言澄清",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：关于桥梁进一步受损的不实信息正在传播，引发公众担忧，此时是否需要对谣言进行回应？"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "暂不澄清，等待谣言自行消散，以免引发更多关注。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "迅速澄清不实言论，通过权威渠道发布澄清信息，稳定舆论情绪",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    1
+                ]
+            }
+        ],
+        "transition": {
+            "舆论引导": [
+                "*"
+            ]
+        }
+    },
+    "舆论引导": {
+        "node_type": "choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "title": "舆论引导",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "texts_typewriter": true,
+                "texts": [
+                    "问题：面对公众的高度关注和复杂舆论环境，您认为哪些舆论引导策略最有效？"
+                ],
+                "imgs": [],
+                "choice_type": "multi",
+                "choices": [
+                    {
+                        "btn": "正面引导: 通过官方媒体发布正向评论，强调政府积极应对和救援措施。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "专业解读：邀请专家解读桥梁结构与质量问题，消除公众疑虑。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "议题设置：围绕“全力救援”“紧急搜救”等话题，集中引导公众关注正面内容。",
+                        "state": 2
+                    }
+                ],
+                "best_choices": [
+                    0,
+                    1,
+                    2
+                ]
+            }
+        ],
+        "transition": {
+            "3章总结": [
+                "*"
+            ]
+        }
+    },
+    "3章总结": {
+        "node_type": "summary_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（三）舆情发酵：信息更新与舆论监控",
+                "title": "<span style='font-weight: bold; text-align: center; font-size: 1.25rem;'>第三章 演练总结</span>",
+                "texts_typewriter": true,
+                "texts": [
+                    "控制舆情发酵恶化，在于快速反应、权威发布和公开透明，通过主动掌控信息节奏和专业舆论引导策略，切实维护政府公信力。",
+                    "1.精准续报，回应诉求： 根据舆情监测与分析，及时更新救援进展、伤亡情况和事故原因等关键信息，满足公众信息需求，避免猜测蔓延。",
+                    "2.澄清谣言，稳定舆情： 主动澄清不实言论，通过权威渠道发布澄清信息，遏制谣言扩散，维护舆论场秩序。",
+                    "3.引导舆论，传递正能量： 通过正面引导、专家解读和议题设置，引导舆论走向，缓解负面情绪，增强政府公信力。",
+                    "请点击智能分析，查看智能系统对您本章演练情况的点评"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": "chapter_transfer"
+    },
+    "4章背景": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "演练目标",
+                "texts_typewriter": true,
+                "texts": [
+                    "&nbsp;&nbsp;&nbsp;&nbsp;本章节将还原政府、公民、媒体等多方参与的真实舆论场景，参与者将通过实践回应关切、议题设置等策略，学习舆论引导的核心方法，提升快速反应和团队协作能力，减少舆论误解与情绪失控的风险。"
+                ],
+                "imgs": [
+                    "4章背景"
+                ]
+            }
+        ],
+        "transition": {
+            "演练操作说明": [
+                "*"
+            ]
+        }
+    },
+    "演练操作说明": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "演练操作说明",
+                "texts_typewriter": true,
+                "texts": [
+                    "快速入门：<br>1. 选择卡牌：点击卡牌查看详细效果。<br>2. 实时反馈：每轮结束后，查看指标变化。<br>3. 调整策略：根据指标变化，调整应对策略。<br><br>使用规则：<br>1.选择顺序：红方 → 蓝方 → 中立方<br>2.每回合红方发起攻势，另外两方基于预设目标，选择单卡或组合卡。（组合策略效果更好）<br><br>策略示例：<br>1.单个策略：<br>红方：【煽动情绪】激发负面情绪。<br>蓝方：【权威发布】稳定社会情绪。<br>中立选择【深度调查】：削弱【谣言扩散】效果，并提升政府公信力。<br>2.组合策略：<br>【话题炒作】+【谣言扩散】：快速提升话题热度和传播范围。<br>【权威发布】+【谣言扩散】，目标削弱谣言影响，稳定社会情绪。<br>"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "背景介绍": [
+                "*"
+            ]
+        }
+    },
+    "背景介绍": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "背景介绍",
+                "texts_typewriter": true,
+                "texts": [
+                    "事件背景： 救援工作进入调查阶段，关于涉事船务公司、逝者家属、大桥质量、受影响岛民等问题逐渐成为舆论焦点，各方利益纷争加剧，负面情绪蔓延。<br><br>舆情态势： 舆论达到白热化阶段，各方声音不断涌现，公众对事故的责任归属产生广泛争议，媒体和社交平台上充斥着不确定的解读和激烈的舆论对抗。<br><br>演练任务： 在这一关键时刻，作为政府应对小组成员，您需要应对各方力量的舆论攻击，并平衡各方利益和情绪，采取有效策略引导舆论，防止舆情进一步恶化。<br>"
+                ],
+                "imgs": [
+                    "背景介绍"
+                ]
+            }
+        ],
+        "transition": {
+            "角色选择": [
+                "*"
+            ]
+        }
+    },
+    "角色选择": {
+        "node_type": "role_choice_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "角色选择",
+                "texts": [],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "红方：（质疑批评者） 目标：利用负面曝光等手段，扩大负面舆情影响。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "蓝方：（政府机构）目标：凭借正面引导等官方手段，维护公信力，平息负面舆情，引导舆论向正面。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "中立方：（专家媒体）目标：独立调查，提供客观分析，引导公众理性思考，促使真相浮出水面。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景1节点1": [
+                "*"
+            ]
+        }
+    },
+    "场景1节点1": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（12点30分）</div><b>简介：</b>网传其中一名逝者为公交司机，车上无乘客<br><b>舆论态势：</b>舆论开始关注逝者身份，悲情氛围初步显现。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【话题炒作】：炒作车辆为公共交通，刺激舆论情绪吸引关注。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【负面曝光】：网民发布非官方事故现场照片，并强调现场惨烈。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【虚假消息】：把其他类似事故现场照片嫁接，混淆视听凸显事故惨烈。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：策划自媒体、网络评论集中关注逝者公交司机身份标签，倒逼政府发布消息。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（12点30分）</div><b>简介：</b>网传其中一名逝者为公交司机，车上无乘客<br><b>舆论态势：</b>舆论开始关注逝者身份，悲情氛围初步显现。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【议题设置】：发起“政府开展应急救援”等话题，引导关注应急救援工作。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【正面引导】：发布救援现场照片，救援人员全力以赴投入工作，展现政府采取及时有效的应急措施。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【谣言澄清】：发布消息称政府暂未发布任何有关逝者身份认证消息，呼吁不信谣不传谣。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：借助媒体的传播力，发布政府动员各方力量组织救援的措施。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（12点30分）</div><b>简介：</b>网传其中一名逝者为公交司机，车上无乘客<br><b>舆论态势：</b>舆论开始关注逝者身份，悲情氛围初步显现。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【理性引导】：发布评论支持政府采取的一切紧急措施，相信政府能够妥善处理此次事件。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论监督】： 呼吁舆论关注此事，政府应尽快发布有关逝者身份的确认信息。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【发起公众讨论】：在社交媒体平台设置”网传逝者为公交司机”话题，吸引公众关注，倒逼政府回应。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景1节点1小结": [
+                "*"
+            ]
+        }
+    },
+    "场景1节点1小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（12点30分）</div><b>简介：</b>网传其中一名逝者为公交司机，车上无乘客<br><b>舆论态势：</b>舆论开始关注逝者身份，悲情氛围初步显现。<br>",
+                "texts": [
+                    "{\"red_goal\": \"成功提升事件热度，吸引公众关注，渲染事故惨烈程度\", \"blue_goal\": \"政府积极开展应急救援，控制局面\", \"neutral_goal\": \"提高事件热度，呼吁推进事件调查\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景1节点2": [
+                "*"
+            ]
+        }
+    },
+    "场景1节点2": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点00分）</div><b>简介</b>：家人接受媒体采访，表示联系不上公交司机万分着急，希望政府尽快公布信息。<br><b>舆论态势</b>：公众同情家属，呼吁尽快发布权威信息。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【煽动情绪】：发布煽动性评论和视频，如“这家人太可怜了，希望政府尽快确认身份”。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【虚假信息】：网传有其他遗体被打捞现场照片，以此推断车辆或有乘客。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【负面曝光】：曝光公交司机家人焦虑过度住院等。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：家属接受媒体采访，希望通过舆论力量寻求救助。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点00分）</div><b>简介</b>：家人接受媒体采访，表示联系不上公交司机万分着急，希望政府尽快公布信息。<br><b>舆论态势</b>：公众同情家属，呼吁尽快发布权威信息。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【情感安抚】：政府相关部门人员登门安抚家属情绪。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【权威发布】：发布救援工作最新进展，确认逝者为公交司机，车上无其他乘客。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【谣言澄清】：澄清“车上或有其他乘客”谣言传言。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：引导主流媒体侧面报道基层政府工作人员前往逝者家属慰问。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点00分）</div><b>简介</b>：家人接受媒体采访，表示联系不上公交司机万分着急，希望政府尽快公布信息。<br><b>舆论态势</b>：公众同情家属，呼吁尽快发布权威信息。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【深度调查】：了解逝者的工作和家庭情况，政府沟通进展等。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【评论分析】：呼吁政府应做好善后处理工作，确保信息公开透明。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【发起公众讨论】：发起为逝者默哀的话题，",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景1节点2小结": [
+                "*"
+            ]
+        }
+    },
+    "场景1节点2小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点00分）</div><b>简介</b>：家人接受媒体采访，表示联系不上公交司机万分着急，希望政府尽快公布信息。<br><b>舆论态势</b>：公众同情家属，呼吁尽快发布权威信息。",
+                "texts": [
+                    "{\"red_goal\": \"利用家属焦虑和网传信息，向政府施压，制造杂音\", \"blue_goal\": \"政府采取具体行动，避免更大的舆论批评\", \"neutral_goal\": \"发布最新进展，以正视听\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景1节点3": [
+                "*"
+            ]
+        }
+    },
+    "场景1节点3": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点30分）</div><b>简介：</b>媒体调查报道称，逝者家境普通，有两个儿子和双方老人需要赡养，妻子身体不好，大家为他突然变故感到惋惜。<br><b>舆论态势：</b>悲情情绪蔓延，对事故原因及政府反应更加关注。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【批评质疑】：质疑事故原因，如“毁一命断一家希望，谁负责？桥怎么建的？”。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论激化】：组织公众到事发地献花悼念，放大悲情及事故关注。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【负面曝光】：曝光逝者家庭困境，如“两子尚小，妻子无工作”。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【话题炒作】：推出“呼吁政府帮司机家属”话题，集纳舆论诉求。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点30分）</div><b>简介：</b>媒体调查报道称，逝者家境普通，有两个儿子和双方老人需要赡养，妻子身体不好，大家为他突然变故感到惋惜。<br><b>舆论态势：</b>悲情情绪蔓延，对事故原因及政府反应更加关注。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【回应关切】：公布调查进展及家属沟通情况，及时回应舆论诉求。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论管控】：降低悼念活动热搜排名，删除煽动评论，呼吁理性关注评论。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【情感安抚】：与家属沟通，提供经济援助及教育支持，缓解悲情。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【议题设置】：推出“共渡难关”“致敬逝者”话题，引导关注救援与关怀。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点30分）</div><b>简介：</b>媒体调查报道称，逝者家境普通，有两个儿子和双方老人需要赡养，妻子身体不好，大家为他突然变故感到惋惜。<br><b>舆论态势：</b>悲情情绪蔓延，对事故原因及政府反应更加关注。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【评论分析】：理性分析家境及社保问题，提出建设性意见",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【发起公众讨论】： 发起“如何帮逝者家属”讨论，引导募捐等务实帮助",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【理性引导】：批评部分言论煽动悲观情绪，呼吁关注救援处置而非批评指责",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景1节点3小结": [
+                "*"
+            ]
+        }
+    },
+    "场景1节点3小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（13点30分）</div><b>简介：</b>媒体调查报道称，逝者家境普通，有两个儿子和双方老人需要赡养，妻子身体不好，大家为他突然变故感到惋惜。<br><b>舆论态势：</b>悲情情绪蔓延，对事故原因及政府反应更加关注。<br>",
+                "texts": [
+                    "{\"red_goal\": \"渲染悲伤情绪，将舆论转向事故原因\", \"blue_goal\": \"稳定舆论及时公开信息确保信息对称\", \"neutral_goal\": \"提醒公众保持理性，借此机会提高自身影响力\"}"
+                ]
+            }
+        ],
+        "transition": {
+            "场景2节点1": [
+                "*"
+            ]
+        }
+    },
+    "场景2节点1": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点30分）</div><b>简介：</b>网民爆料称涉事船只不久前曾因“通过特定水域未加强瞭望”收到过海事处罚，质疑船务公司管理不严，操作不当。<br><b>舆论态势：</b>新线索出现引领舆论变化，舆论关注涉事船只和责任公司。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【虚假消息】：结合船只历史受罚背景，怀疑驾驶员酗酒、精神失常导致事故发生。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【谣言传言】：网传驾驶员及船员逃离事故现场。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【负面曝光】：搜集并整理涉事船只、驾驶员等更多历史负面信息，例如历史违规记录、安全事故记录等。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：策划言论称，船只被罚后未消除隐患，为此次事故发生埋下伏笔。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点30分）</div><b>简介：</b>网民爆料称涉事船只不久前曾因“通过特定水域未加强瞭望”收到过海事处罚，质疑船务公司管理不严，操作不当。<br><b>舆论态势：</b>新线索出现引领舆论变化，舆论关注涉事船只和责任公司。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【权威发布】：发布涉事船只的详细信息，确认该船只之前的确收到过海事处罚。宣布已对该公司及船员展开调查，承诺及时公布调查进展。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【谣言澄清】：针对网传驾驶员及船员逃离消息进行辟谣，提示公众不信谣不传谣。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【回应关切】：表示政府关注到网络舆情，会及时通报事故最新调查情况。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：动员网评员积极转载、点赞权威发布、谣言澄清，并呼吁关注权威发布，不信谣不传谣等。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点30分）</div><b>简介：</b>网民爆料称涉事船只不久前曾因“通过特定水域未加强瞭望”收到过海事处罚，质疑船务公司管理不严，操作不当。<br><b>舆论态势：</b>新线索出现引领舆论变化，舆论关注涉事船只和责任公司。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【舆论监督】：分析此次事故中船务公司可能存在的责任，呼吁政府加强监管，并公开调查结果。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【发起公众讨论】：设置事故原因分析讨论话题专区，集合舆论对于事故原因的看法观点。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【评论分析】：引用权威信息，初步分析事故原因可能，引导舆论理性讨论。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景2节点1小结": [
+                "*"
+            ]
+        }
+    },
+    "场景2节点1小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点30分）</div><b>简介：</b>网民爆料称涉事船只不久前曾因“通过特定水域未加强瞭望”收到过海事处罚，质疑船务公司管理不严，操作不当。<br><b>舆论态势：</b>新线索出现引领舆论变化，舆论关注涉事船只和责任公司。<br>",
+                "texts": [
+                    "{\"red_goal\": \"制造杂音，将舆论引向驾驶员操作不当导致事故发生\", \"blue_goal\": \"发布权威信息，掌握舆论主动权\", \"neutral_goal\": \"引导舆论理性思考\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景2节点2": [
+                "*"
+            ]
+        }
+    },
+    "场景2节点2": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点40分）</div><b>简介：</b>媒体曝光涉事船只所属公司为“佛山良辉船务服务有限公司”，开始引发公众对船务公司责任的讨论。<br><b>舆论态势：</b>舆论质疑涉事船务公司安全管理的严重缺失可能是导致事故的主要原因。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【话题炒作】：推出“公司曾因安全隐患被罚”话题，强化对其责任的批评。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【负面曝光】：汇总船务公司超载等历史问题，放大公众对其责任的质疑。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【煽动情绪】：发布言论如“老板别想跑，企业难逃责”，激发愤怒。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：推动媒体曝光，扩大社会对船务公司责任的关注。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点40分）</div><b>简介：</b>媒体曝光涉事船只所属公司为“佛山良辉船务服务有限公司”，开始引发公众对船务公司责任的讨论。<br><b>舆论态势：</b>舆论质疑涉事船务公司安全管理的严重缺失可能是导致事故的主要原因。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【正面引导】：强调责任人已受控、调查组成立，化解责任质疑。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【议题设置】：推出“责任人被控”“调查组成立”议题，转移舆论关注点。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【专业解读】：邀请专家澄清水域瞭望和管理问题，强调理性分析。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：联合央媒发布调查进展，提升政府权威信息传播效果。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点40分）</div><b>简介：</b>媒体曝光涉事船只所属公司为“佛山良辉船务服务有限公司”，开始引发公众对船务公司责任的讨论。<br><b>舆论态势：</b>舆论质疑涉事船务公司安全管理的严重缺失可能是导致事故的主要原因。<br>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【深度调查】：深挖船务公司运营及历史，揭示事实不偏任何一方。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论监督】：呼吁严查企业，推动事故调查进展。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【独立调查报告】：发布公司深入调查报道，试图客观厘清责任。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景2节点2小结": [
+                "*"
+            ]
+        }
+    },
+    "场景2节点2小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（14点40分）</div><b>简介：</b>媒体曝光涉事船只所属公司为“佛山良辉船务服务有限公司”，开始引发公众对船务公司责任的讨论。<br><b>舆论态势：</b>舆论质疑涉事船务公司安全管理的严重缺失可能是导致事故的主要原因。<br>",
+                "texts": [
+                    "{\"red_goal\": \"引导质疑事故原因为船务公司\", \"blue_goal\": \"迅速回应，引导舆论\", \"neutral_goal\": \"发布调查，呼吁政府介入处置\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景2节点3": [
+                "*"
+            ]
+        }
+    },
+    "场景2节点3": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点00分）</div><b>简介：</b>社交媒体上部分网友开始质疑政府在监管船务公司方面的疏忽，推测政府可能未及时检查和整治不合格船只。<br><b>舆论态势：</b>负面舆情上升，舆论质疑批评政府的管理存在失职。<br></span>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【制造阴谋论】：散布政府与涉事船务公司存在利益输送消息。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【煽动情绪】：发表激烈言论，激发公众对政府的不满。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【批评质疑】：直接质疑政府的监管责任，要求政府承担责任。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：动员舆论发表对政府监管失职的质疑和批评观点。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点00分）</div><b>简介：</b>社交媒体上部分网友开始质疑政府在监管船务公司方面的疏忽，推测政府可能未及时检查和整治不合格船只。<br><b>舆论态势：</b>负面舆情上升，舆论质疑批评政府的管理存在失职。<br></span>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【专业解读】：邀请海事和法律专家解读法规，阐释监管工作和挑战，倡导理性看待问题。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【情感安抚】：收集舆论建议，保持民意渠道畅通，体现政府解决诚意。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【正面引导】：展示政府在水上交通安全的成果，如事故率下降、救援能力提升。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：通过权威媒体报道展现政府积极行动，彰显政府担当作为。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点00分）</div><b>简介：</b>社交媒体上部分网友开始质疑政府在监管船务公司方面的疏忽，推测政府可能未及时检查和整治不合格船只。<br><b>舆论态势：</b>负面舆情上升，舆论质疑批评政府的管理存在失职。<br></span>",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【深度调查】：深度调查政府对于涉事船务公司的监管管理问题，揭示可能导致事故的监管层面原因。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【发起公众讨论】：在社交平台发起关于 ‘如何加强船务公司监管’ 的讨论，鼓励公众提出意见和建议，督促政府完善监管机制。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【理性引导】：提醒大家不能仅凭猜测和情绪化反应来判断政府的监管工作，为事故的妥善处理和责任的明确提供良好的舆论支持。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景2节点3小结": [
+                "*"
+            ]
+        }
+    },
+    "场景2节点3小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点00分）</div><b>简介：</b>社交媒体上部分网友开始质疑政府在监管船务公司方面的疏忽，推测政府可能未及时检查和整治不合格船只。<br><b>舆论态势：</b>负面舆情上升，舆论质疑批评政府的管理存在失职。<br></span>",
+                "texts": [
+                    "{\"red_goal\": \"将舆论矛头指向政府监管失职\", \"blue_goal\": \"解疑释惑，平息公众情绪\", \"neutral_goal\": \"营造良好舆论氛围\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景3节点1": [
+                "*"
+            ]
+        }
+    },
+    "场景3节点1": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点20分）</div><b>简介：</b>媒体开始对大桥背景展开调查，曝光沥心沙大桥防撞能力加固项目曾三次延期。<br><b>舆情态势：</b>公众质疑大桥安全性，舆论批评矛头指向政府部门，舆情迅速升温。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【批评质疑】：针对大桥安全性问题，对政府部门进行公开批评，要求解释延期的原因。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论激化】：通过网络大V和水军，迅速放大负面信息，将事件升级为“政府不作为”的公共议题。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【负面曝光】：集中报道沥心沙大桥防撞能力加固项目延期的历史细节，揭示政府在基础设施安全管理方面的失误。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：动员网络力量，传播负面信息，扩大影响。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点20分）</div><b>简介：</b>媒体开始对大桥背景展开调查，曝光沥心沙大桥防撞能力加固项目曾三次延期。<br><b>舆情态势：</b>公众质疑大桥安全性，舆论批评矛头指向政府部门，舆情迅速升温。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【依法处理】：对网络水军扰乱社会秩序消极言论依法处理。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【正面引导】：发布关于大桥其他安全加固项目成功案例的正面新闻，缓解公众对安全性的担忧。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【回应关切】：回应延期出于技术原因，承诺依法依规处理。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【媒体合作】：更新发布政府对大桥加固进展，展现政府积极行动。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点20分）</div><b>简介：</b>媒体开始对大桥背景展开调查，曝光沥心沙大桥防撞能力加固项目曾三次延期。<br><b>舆情态势：</b>公众质疑大桥安全性，舆论批评矛头指向政府部门，舆情迅速升温。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【深度调查】：进一步深度调查沥心沙大桥的建设背景，包括延期的原因、建设方的管理情况，发布更多公开信息。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论监督】：分析大桥延期背后的管理问题，呼吁政府加强对基础设施建设的监管。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【发起公众讨论】：通过平台发布“沥心沙大桥是否安全？”的讨论话题，促进多方观点交流，避免单一声音主导舆论。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景3节点1小结": [
+                "*"
+            ]
+        }
+    },
+    "场景3节点1小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点20分）</div><b>简介：</b>媒体开始对大桥背景展开调查，曝光沥心沙大桥防撞能力加固项目曾三次延期。<br><b>舆情态势：</b>公众质疑大桥安全性，舆论批评矛头指向政府部门，舆情迅速升温。",
+                "texts": [
+                    "{\"red_goal\": \"将舆论矛头指向政府监管失职\", \"blue_goal\": \"消除公众担忧情绪\", \"neutral_goal\": \"引导舆论理性讨论\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景3节点2": [
+                "*"
+            ]
+        }
+    },
+    "场景3节点2": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点30分）</div><b>简介：</b>媒体调查披露大桥的建设方、监理方等问题，揭示桥梁在过去曾发生过安全事故。<br><b>舆情态势：</b>开始关注大桥的建设和监理过程，对政府的监管能力表示强烈质疑。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【话题炒作】：用吸睛标题和标签，提升大桥问题及历史事故关注度",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【群体事件】：组织抗议或游行，施加政府压力。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【传言谣言】：散布大桥招投标违规、偷工减料、验收造假传言，指向政府监管失职",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：动员网络力量传播信息，扩大舆论声势",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点30分）</div><b>简介：</b>媒体调查披露大桥的建设方、监理方等问题，揭示桥梁在过去曾发生过安全事故。<br><b>舆情态势：</b>开始关注大桥的建设和监理过程，对政府的监管能力表示强烈质疑。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【议题设置】：强调政府严格把关大桥建设，宣传基建安全措施",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【依法处理】：依法处置抗议扰序行为，及时劝退线下群体行动",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【澄清谣言】：及时辟谣大桥质量传言，化解舆论质疑政府监管失职",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：联合权威媒体发布正面报道，扭转负面舆情",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点30分）</div><b>简介：</b>媒体调查披露大桥的建设方、监理方等问题，揭示桥梁在过去曾发生过安全事故。<br><b>舆情态势：</b>开始关注大桥的建设和监理过程，对政府的监管能力表示强烈质疑。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【深度调查】：深入调查大桥建设、监理及招投标，获取客观证据",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论监督】：梳理舆情，指出问题，呼吁政府回应澄清",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【发起公众讨论】： 发起“大桥监管存疑？”讨论，促公众理性思考",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景3节点2小结": [
+                "*"
+            ]
+        }
+    },
+    "场景3节点2小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点30分）</div><b>简介：</b>媒体调查披露大桥的建设方、监理方等问题，揭示桥梁在过去曾发生过安全事故。<br><b>舆情态势：</b>开始关注大桥的建设和监理过程，对政府的监管能力表示强烈质疑。",
+                "texts": [
+                    "{\"red_goal\": \"将舆论矛头指向政府\", \"blue_goal\": \"避免升级，扭转舆论态势\", \"neutral_goal\": \"挖掘问题，推进事态发展\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景3节点3": [
+                "*"
+            ]
+        }
+    },
+    "场景3节点3": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点40分）</div><b>简介：</b>网络流传一份辖区内桥梁分布图，舆论担心基础设施质量安全问题。<br><b>舆论态势：</b>公众对基础设施质量安全普遍担忧，恐慌情绪蔓延。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【制造阴谋论】：质疑政府隐瞒危桥信息，煽动公众对政府的不信任。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论激化】：将“桥梁安全问题”问题与其他社会问题关联，对政府全面质疑批评。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【煽动情绪】：渲染“桥梁安全危机”的氛围，引发公众恐慌。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：发布相关信息，扩大信息的传播范围。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点40分）</div><b>简介：</b>网络流传一份辖区内桥梁分布图，舆论担心基础设施质量安全问题。<br><b>舆论态势：</b>公众对基础设施质量安全普遍担忧，恐慌情绪蔓延。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【专业解读】：邀请专家进行安全评估，普及桥梁安全知识，增强公众信心。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论管控】：“政府采取技术手段，降低桥梁分布图在网络上的传播范围，并删除部分煽动性评论。”",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【情感安抚】：通过官方媒体向公众表达关心，承诺加强基础设施安全检查，安抚恐慌情绪。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：动员网络文明志愿者驳斥谣言，呼吁公众理性看待问题，不信谣、不传谣。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点40分）</div><b>简介：</b>网络流传一份辖区内桥梁分布图，舆论担心基础设施质量安全问题。<br><b>舆论态势：</b>公众对基础设施质量安全普遍担忧，恐慌情绪蔓延。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【理性引导】：普及桥梁安全知识，解释桥梁安全检测的标准、流程。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【评论分析】：呼吁政府及时回应公众关切，加强信息公开。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【发起公众讨论】：发起“如何看待桥梁安全问题”等话题的讨论，引导公众理性思考。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景3节点3小结": [
+                "*"
+            ]
+        }
+    },
+    "场景3节点3小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（15点40分）</div><b>简介：</b>网络流传一份辖区内桥梁分布图，舆论担心基础设施质量安全问题。<br><b>舆论态势：</b>公众对基础设施质量安全普遍担忧，恐慌情绪蔓延。",
+                "texts": [
+                    "{\"red_goal\": \"渲染“桥梁安全危机”的氛围\", \"blue_goal\": \"提高舆论认知水平和尝试，安抚公众焦虑恐慌情绪\", \"neutral_goal\": \"引导公众理性看待桥梁安全问题\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景4节点1": [
+                "*"
+            ]
+        }
+    },
+    "场景4节点1": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点00分）</div><b>事件：</b>大桥事故导致周边居民面临交通中断、供水中断等生活保障问题，引发社会舆论关注。<br><b>舆论态势：</b>民生保障问题刺激舆论热度，批评者质疑政府救援效率和应急处置能力。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【负面曝光】：曝光岛上居民抢购矿泉水的照片和视频，突出供水中断带来的生活困难。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论激化】：利用网络大V和水军，放大负面情绪，将事件上升为政府失职问题。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【话题炒作】：使用“三民岛告急”、“政府救援不力”等标签，引发公众对岛民困境的关注。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：联系媒体，报道岛上居民生活困境，扩大舆论影响力。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点00分）</div><b>事件：</b>大桥事故导致周边居民面临交通中断、供水中断等生活保障问题，引发社会舆论关注。<br><b>舆论态势：</b>民生保障问题刺激舆论热度，批评者质疑政府救援效率和应急处置能力。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【回应关切】：公开回应居民的困难，承诺尽快解决供水和出行问题，安抚公众情绪。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论管控】：基于情况事实，适当控制负面信息传播。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【正面引导】：说明政府解决问题的进度和存在的难点，并说明物资调拨信息",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：组织网评员正面发声，引导舆论，强调政府的责任和努力。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点00分）</div><b>事件：</b>大桥事故导致周边居民面临交通中断、供水中断等生活保障问题，引发社会舆论关注。<br><b>舆论态势：</b>民生保障问题刺激舆论热度，批评者质疑政府救援效率和应急处置能力。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【深度调查】：了解真实情况，并调查救援物资是否及时到位。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【评论分析】：发表评论文章，分析岛上民生问题的原因，并提出改进建议。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【独立调查报告】：进行独立调查，撰写详细的调查报告，客观呈现事件的全貌。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景4节点1小结": [
+                "*"
+            ]
+        }
+    },
+    "场景4节点1小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点00分）</div><b>事件：</b>大桥事故导致周边居民面临交通中断、供水中断等生活保障问题，引发社会舆论关注。<br><b>舆论态势：</b>民生保障问题刺激舆论热度，批评者质疑政府救援效率和应急处置能力。",
+                "texts": [
+                    "{\"red_goal\": \"质疑政府的救援能力，为后续的质疑埋下伏笔\", \"blue_goal\": \"展示政府积极应对的态度，稳住局势\", \"neutral_goal\": \"保持客观独立，深度调查事件真相\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景4节点2": [
+                "*"
+            ]
+        }
+    },
+    "场景4节点2": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点30分）</div><b>简介：</b>岛民向媒体反映，农产品无法运输，焦虑情绪加剧，媒体开始报道农民生活困境。<br><b>舆论态势：</b>公众开始关注岛民的经济损失，对政府的救援能力产生质疑。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【煽动情绪】：发布农产品滞销照片和视频，激化公众不满。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【群体事件】：煽动岛民组织小规模抗议，表达诉求。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【批评质疑】：质疑政府救援措施，要求解释农产品运输问题。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：扩大媒体报道，集中报道岛民经济损失。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点30分）</div><b>简介：</b>岛民向媒体反映，农产品无法运输，焦虑情绪加剧，媒体开始报道农民生活困境。<br><b>舆论态势：</b>公众开始关注岛民的经济损失，对政府的救援能力产生质疑。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【情感安抚】：表达关怀慰问，承诺解决农产品运输问题。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论管控】：适当控制负面信息传播，维护秩序。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【专业解读】：邀请专家解释运输困难，提出解决方案。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：组织网评员正面发声，引导舆论。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点30分）</div><b>简介：</b>岛民向媒体反映，农产品无法运输，焦虑情绪加剧，媒体开始报道农民生活困境。<br><b>舆论态势：</b>公众开始关注岛民的经济损失，对政府的救援能力产生质疑。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【评论分析】：分析农产品滞销原因，提出改进建议。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论监督】：持续监督政府救援行动，促其更负责任。。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【发起公众讨论】：发起讨论，收集意见，为解决问题提供支持。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景4节点2小结": [
+                "*"
+            ]
+        }
+    },
+    "场景4节点2小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（16点30分）</div><b>简介：</b>岛民向媒体反映，农产品无法运输，焦虑情绪加剧，媒体开始报道农民生活困境。<br><b>舆论态势：</b>公众开始关注岛民的经济损失，对政府的救援能力产生质疑。",
+                "texts": [
+                    "{\"red_goal\": \"转移舆论焦点，加剧公众对政府的不满情绪\", \"blue_goal\": \"转移舆论焦点，加剧公众对政府的不满情绪\", \"neutral_goal\": \"保持监督，提出专业建议\"}"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "场景4节点3": [
+                "*"
+            ]
+        }
+    },
+    "场景4节点3": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "red_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（17点00分）</div><b>简介：</b>民向媒体抱怨政府信息公开不及时，质疑政府未能及时恢复交通与供水设施。<br><b>舆论态势：</b>公众对政府信息公开和救援效率的质疑达到顶峰，政府面临严重的信任危机。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【制造阴谋论】：暗示政府隐瞒信息，逃避责任，加剧不信任。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论激化】：网络大V和水军，快速扩大负面信息传播。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【传言谣言】：散布救援物资分配不公的谣言，加剧不满。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【媒体合作】：联合媒体集中报道政府不作为。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "blue_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（17点00分）</div><b>简介：</b>民向媒体抱怨政府信息公开不及时，质疑政府未能及时恢复交通与供水设施。<br><b>舆论态势：</b>公众对政府信息公开和救援效率的质疑达到顶峰，政府面临严重的信任危机。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 2,
+                "choices": [
+                    {
+                        "btn": "【权威发布】：定期发布救援进展，承诺公开透明。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【依法处理】：强调依法处理造谣者。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【回应关切】：详细解释救援缓慢原因，承诺加快救援速度。",
+                        "state": 2
+                    },
+                    {
+                        "btn": "【网络动员】：公用策略）组织网评员正面引导舆论。",
+                        "state": 3
+                    }
+                ]
+            },
+            {
+                "role": "neutral_side",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "texts_typewriter": true,
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（17点00分）</div><b>简介：</b>民向媒体抱怨政府信息公开不及时，质疑政府未能及时恢复交通与供水设施。<br><b>舆论态势：</b>公众对政府信息公开和救援效率的质疑达到顶峰，政府面临严重的信任危机。",
+                "texts": [],
+                "imgs": [],
+                "choice_type": "multi",
+                "choice_limit": 1,
+                "choices": [
+                    {
+                        "btn": "【理性引导】：发文呼吁理性看待，提醒政府加强信息公开。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "【舆论监督】：持续监督政府救援进展和信息公开。",
+                        "state": 1
+                    },
+                    {
+                        "btn": "【独立调查报告】：发布调查报告，还原真相，提供客观分析。",
+                        "state": 2
+                    }
+                ]
+            }
+        ],
+        "transition": {
+            "场景4节点3小结": [
+                "*"
+            ]
+        }
+    },
+    "场景4节点3小结": {
+        "node_type": "reward_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<div style='text-align:center; font-size:0.875rem; font-weight:bold'>事件动态（17点00分）</div><b>简介：</b>民向媒体抱怨政府信息公开不及时，质疑政府未能及时恢复交通与供水设施。<br><b>舆论态势：</b>公众对政府信息公开和救援效率的质疑达到顶峰，政府面临严重的信任危机。",
+                "texts": [
+                    "{\"red_goal\": \"将事件推向高潮，引发公众对政府的不满\", \"blue_goal\": \"通过信息公开挽回公众信心\", \"neutral_goal\": \"客观调查为公众提供可靠信息，平衡各方观点\"}"
+                ],
+                "imgs": [
+                    "https://s.coze.cn/t/Cv6iriasST2_46A6/"
+                ]
+            }
+        ],
+        "transition": {
+            "4章总结": [
+                "*"
+            ]
+        }
+    },
+    "4章总结": {
+        "node_type": "summary_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（四）舆论博弈：多方介入与攻防演练",
+                "title": "<span style='font-weight: bold; text-align: center; font-size: 1.25rem;'>第四章 演练总结</span>",
+                "texts_typewriter": true,
+                "texts": [
+                    "通过本章的攻防演练，可以更加深刻地理解复杂舆论场中的攻防逻辑与引导策略。<br>",
+                    "1.多方协作的重要性<br>红蓝中三方的交互凸显了多方协作的必要性。通过高效沟通与分工协作，形成舆论引导合力，最大程度引导舆论趋向理性。",
+                    "2.精准回应与议题设置<br>及时、准确回应公众关切，结合议题设置策略，是消除误解、化解情绪对立的关键，能够有效避免舆情进一步失控。",
+                    "3.全局视角与社会责任<br>面对舆情高涨，需以全局视角关注公众最关切的问题，用专业态度回应社会议题，增强民众信任，推动实际问题的解决。",
+                    "本章实战全面提升了团队应对复杂舆论场的能力，帮助参与者在真实场景中学习如何把握舆论节奏、平衡多方立场，确保舆论引导效果最优。"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": "chapter_transfer"
+    },
+    "5章背景": {
+        "node_type": "background_node",
+        "msg": [
+            {
+                "role": "gov_staff",
+                "chapter": "（五）直面媒体：新闻发布与媒体应对",
+                "title": "场景介绍",
+                "texts_typewriter": true,
+                "texts": [
+                    "<b>事件背景：</b><br>&nbsp;&nbsp;&nbsp;&nbsp;舆情仍然汹涌，舆论对事故责任、后续处理及政府态度高度关注，政府决定召开新闻发布会，公布事故调查的最新进展，并回答媒体和公众的提问<br><br>演练任务：<br>&nbsp;&nbsp;&nbsp;&nbsp;作为政府新闻发言人，您将接受来自各大媒体的尖锐提问，需要在复杂的舆论环境中保持冷静，理智回应，稳定社会情绪。"
+                ],
+                "imgs": [
+                    "5章背景"
+                ]
+            }
+        ],
+        "transition": {
+            "问题1": [
+                "*"
+            ]
+        }
+    },
+    "问题1": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“事故的主要原因是什么？是否存在人为疏忽？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "初步调查显示，事故可能与船员操作失误有关，具体原因仍在进一步调查中。我们会及时公布进展。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "目前具体原因尚不明确，但相关部门正在全力核查中，请耐心等待官方发布。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题2": [
+                "*"
+            ]
+        }
+    },
+    "问题2": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“为什么选择现在这个时间点，召开新闻发布会？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们优先保障救援工作，同时确保发布的信息真实准确，避免误导公众。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "发布会稍有延迟，是为了综合考虑各方面因素。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题3": [
+                "*"
+            ]
+        }
+    },
+    "问题3": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“其他桥梁是否也存在类似隐患？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们已启动全面排查，并将对相关桥梁的安全性进行检测和升级。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "我们可以保证其他桥梁没有问题，不需要担心。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题4": [
+                "*"
+            ]
+        }
+    },
+    "问题4": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“事故对居民生活的影响到底有多大？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "政府已采取紧急措施保障居民通行，并将尽快修复大桥，减少对生活的影响。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "可能会有一些影响，但这不是重点。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题5": [
+                "*"
+            ]
+        }
+    },
+    "问题5": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“事故对居民生活的影响会持续多久？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们已启动紧急交通保障方案，尽快恢复正常生活。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "确实有重大影响，我们感到抱歉。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题6": [
+                "*"
+            ]
+        }
+    },
+    "问题6": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“政府将采取哪些措施避免类似事故？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们已制定专项行动计划，包括桥梁排查和船舶管理升级。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "未来会有一些调整措施，稍后公布。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题7": [
+                "*"
+            ]
+        }
+    },
+    "问题7": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“这次事故是否反映了安全监管问题？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们将调查原因，如有漏洞会迅速整改。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "监管没有问题，这是船员失误导致的。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题8": [
+                "*"
+            ]
+        }
+    },
+    "问题8": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“网传辖区内多个大桥也存在安全质量问题，请问政府如何回应？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们已经启动辖区内所有桥梁的全面安全排查，具体情况会及时向公众公布。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "这种传言完全不实，我们的桥梁都是按标准建造的，请公众不要相信谣言。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题9": [
+                "*"
+            ]
+        }
+    },
+    "问题9": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“有网友批评救援速度慢，您怎么看？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们理解公众担忧，救援正全力推进。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "这样的批评不负责任，救援已经尽力了。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "问题10": [
+                "*"
+            ]
+        }
+    },
+    "问题10": {
+        "node_type": "diag_choice_node",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "“政府能保证类似事故不会再发生吗？”"
+                ],
+                "imgs": [],
+                "choices": [
+                    {
+                        "btn": "我们将采取措施降低风险，但任何措施都有改进空间。",
+                        "state": 0
+                    },
+                    {
+                        "btn": "我们保证以后绝不会发生类似事故。",
+                        "state": 1
+                    }
+                ],
+                "best_choices": [
+                    0
+                ]
+            }
+        ],
+        "transition": {
+            "5章总结": [
+                "*"
+            ]
+        }
+    },
+    "5章总结": {
+        "node_type": "summary_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "（五）直面媒体：新闻发布与媒体应对",
+                "title": "<span style='font-weight: bold; text-align: center; font-size: 1.25rem;'>第五章 演练总结</span>",
+                "texts": [
+                    "核心学习点：",
+                    "1.信息准确与透明： 准确透明的回应增强信任，避免不实信息引发舆情。",
+                    "2.主动行动与责任感： 积极展现解决问题的行动力和责任担当。",
+                    "3.澄清谣言与舆论引导： 及时通过权威渠道澄清谣言，引导公众以官方信息为准。",
+                    "4.冷静回应批评： 管理情绪，正面引导批评，化解舆论矛盾。",
+                    "5.避免过度承诺： 承诺要具体可行，避免次生舆情。",
+                    "通过本章节的模拟演练，参与者应能掌握在突发事件中与媒体互动的基本原则，包括准确、透明、主动、冷静的沟通技巧，了解常见舆情风险点，并能根据不同问题选择最优的应对策略，为构建正面的舆论氛围奠定基础。",
+                    "请点击智能分析，查看智能系统对您本章演练情况的点评"
+                ],
+                "imgs": []
+            }
+        ],
+        "transition": "chapter_transfer"
+    },
+    "尚未完成": {
+        "node_type": "completed_summary_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "",
+                "title": "",
+                "texts": [],
+                "imgs": []
+            }
+        ],
+        "transition": {
+            "演练流程": [
+                "*"
+            ]
+        }
+    },
+    "6章总结": {
+        "node_type": "final_summary_node",
+        "msg": [
+            {
+                "role": "*",
+                "chapter": "游戏完成",
+                "title": "<span style='font-weight: bold; text-align: center; font-size: 1.25rem;'>舆情挑战总结</span>",
+                "texts": [
+                    "{\"title\": \"基础不足\", \"brief\": \"舆情处置技巧有待提升，很多决策点未能精准把握，可能错失关键时机。\", \"suggestion\": [\"打好基础：巩固舆情理论，了解信息发布的试剂盒流程，做些模拟练习，提高判断力！\", \"从错中学：每次决策后反思，记住“不能等，不能拖”哦！\"]}",
+                    "{\"title\": \"有潜力，待提升\", \"brief\": \"已经能做出基本的决策，但在一些复杂场景下，判断力和策略运用上还有提升空间。\", \"suggestion\": [\"增强应急反应：加强在紧急情况下的决策敏捷度，确保信息发布既迅速又准确。\", \"多尝试不同策略：多进行模拟演练，并尝试不同的应对方式，以便真实场景处置游刃有余。\"]}",
+                    "{\"title\": \"表现优秀\", \"brief\": \"您已经掌握了舆情应对的核心技巧，能稳定舆论，但细节上还有小幅提升空间。\", \"suggestion\": [\"精益求精：进一步提升信息审核和发布的精准度，确保没有遗漏的细节。\", \"加强舆情分析：多关注舆论的走向，时刻准备调整应对策略。\"]}",
+                    "{\"title\": \"超级棒，舆情高手！\", \"brief\": \"您在舆情危机处理上游刃有余，各项决策都相当到位，能够迅速稳定局面，舆情引导能力非常强。\", \"suggestion\": [\"分享经验：您已经非常熟练了，和团队成员分享您的经验，帮助他们也能快速应对舆情。\", \"保持学习：舆情应对的技巧和策略会不断进化，保持学习和敏锐的洞察力，走在前沿！这种风格会更适合手机游戏的轻松氛围，也更易于玩家快速理解和接受反馈。\"]}"
+                ],
+                "imgs": [
+                    "Dlevel",
+                    "Clevel",
+                    "Blevel",
+                    "Alevel"
+                ]
+            }
+        ],
+        "transition": {
+            "end": [
+                "*"
+            ]
+        }
+    },
+    "end": {
+        "node_type": "end",
+        "msg": [
+            {
+                "role": "*",
+                "texts": [
+                    "游戏结束"
+                ],
+                "imgs": [
+                    "https://s.coze.cn/t/Cv6iriasST2_46A6/"
+                ]
+            }
+        ]
+    }
+}

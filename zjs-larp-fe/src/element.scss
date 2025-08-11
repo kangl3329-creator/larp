@@ -1,0 +1,12 @@
+.el-button.el-button--primary:not(.is-disabled):focus {
+    background-color: var(--el-color-primary);
+}
+
+.el-button.is-link:not(.is-disabled):focus {
+    color: var(--el-button-text-color) !important;
+    background-color: none !important;
+}
+
+.el-button.el-button--small:not(.is-disabled, .el-button--primary):focus {
+    background-color: none !important;
+}

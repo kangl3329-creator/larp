@@ -1,0 +1,6 @@
+README.md
+setup.py
+zjs_larp_be.egg-info/PKG-INFO
+zjs_larp_be.egg-info/SOURCES.txt
+zjs_larp_be.egg-info/dependency_links.txt
+zjs_larp_be.egg-info/top_level.txt

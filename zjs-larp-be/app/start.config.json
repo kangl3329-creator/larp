@@ -1,0 +1,9 @@
+{
+    "apps": [
+      {
+        "name": "larp_server",
+        "interpreter": "/home/shike/miniconda3/envs/larp/bin/python",
+        "script": "main.py"
+      }
+    ]
+  }
